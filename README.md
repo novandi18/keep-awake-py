@@ -34,12 +34,12 @@ pip install pyautogui keyboard
 
 ## Usage
 
-Place `keep_awake_sched.py` in your project folder, then run one of the modes below.
+Place `app.py` in your project folder, then run one of the modes below.
 
 ### Infinite Mode (24/7)
 
 ```bash
-python keep_awake_sched.py --infinite --interval 30
+python app.py --infinite --interval 30
 ```
 
 * `--interval` = seconds between jiggles (default `30`, minimum `5`)
@@ -48,10 +48,10 @@ python keep_awake_sched.py --infinite --interval 30
 
 ```bash
 # Mon–Fri, 09:00–18:00
-python keep_awake_sched.py --days mon-fri --start 09:00 --end 18:00 --interval 30
+python app.py --days mon-fri --start 09:00 --end 18:00 --interval 30
 
 # Every day, 20:00–02:00 (crosses midnight)
-python keep_awake_sched.py --days everyday --start 20:00 --end 02:00 --interval 45
+python app.py --days everyday --start 20:00 --end 02:00 --interval 45
 ```
 
 ---
